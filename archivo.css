@@ -1,0 +1,182 @@
+body {
+      margin: 0;
+      padding: 0;
+}
+
+#main0 {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      height: 100vh;
+      width: 100vw;
+      background-color: black;
+      color: blue;
+      font-family: monospace;
+      font-size: 25px;
+}
+
+#contenedor0 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      height: 50px;
+      width: 100vw;
+}
+
+#fecha, #hora, #tiempo {
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+}
+
+#fecha {
+      width: 430px;
+}
+
+#hora {
+      width: 200px;
+}
+
+#tiempo {
+      width: 390px;
+}
+
+#interfaz {      
+      height: 498px;
+      width: 100vw;
+      background-color: #87CEEB;
+      color: red;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+}
+
+#interfaz_0 {
+      height: 480px;
+      width: 600px;
+      background-color: black;
+      border-radius: 20px;
+      margin-top: 10px;
+      margin-left: 10px;
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 10px;
+}
+
+#interfaz_0_0 {
+      height: 30px;
+      width: 600px;
+      z-index: 10;
+      font-size: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 20px;
+}
+
+#interfaz_0_1 {
+      height: 410px;
+      width: 598px;
+      font-size: 15px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+}
+
+#interfaz_0_1_0 {
+      height: 328px;
+      width: 298px;
+      overflow: hidden;
+}
+
+#interfaz_0_1_0 img {
+      height: 250px;
+      width: 250px;      
+      margin-top: 30px;
+      margin-left: 50px;
+}
+
+#interfaz_0_1_1 {
+      height: 278px;
+      width: 298px;
+      font-size: 20px;
+      font-family: bold;
+      text-align: center;
+      color: green;
+      padding-top: 50px;
+}
+
+#interfaz_0_1_2, #interfaz_0_1_3 {
+      height: 40px;
+      width: 298px;
+      font-size: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 20px;
+}
+
+#interfaz_1 {
+      height: 480px;
+      width: 390px;
+      background-color: #A52A2A;
+      border-radius: 20px;
+      margin-top: 10px;
+}
+
+#interfaz_1_0, #interfaz_1_2 {
+      height: 200px;
+      width: 390px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 10px;
+}
+
+#interfaz_1_1 {
+      height: 60px;
+      width: 390px;
+      font-size: 20px;
+      text-align: center;
+      color: yellow;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+
+#parrafo_1 {
+      color: red;
+}
+
+#parrafo_2 {
+      color: green;
+}
+
+#texto_0 {
+      font-size: 28px;
+      font-family: Papyrus;
+}
+
+b {
+      color: orange;
+}
+
+.button_0 {
+      background-color: black;
+      color: white;
+      height: 100px;
+      width: 300px;
+      border-radius: 12px;
+      border: none;
+      font-size: 30px;
+      font-weight: bold;
+}
+
+.button_0:hover {
+      cursor: pointer;
+      color: green;
+}
+
+.rojo {
+      color: red;
+      font-weight: bold;
+}
